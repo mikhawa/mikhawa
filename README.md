@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- En-tête visuel épuré (modifiable avec vos codes couleurs hexadécimaux) -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e293b&height=150&section=header&text=Micha%C3%ABl%20J.%20Pitz&fontSize=40&fontColor=f8fafc&fontAlignY=42&desc=D%C3%A9veloppeur%20Web%20%E2%80%A2%20PHP%20%7C%20Symfony%20%7C%20APIs%20%26%20Infrastructures&descAlignY=70&descSize=16" width="100%" alt="Bannière Michaël J. Pitz" />
+<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e293b&height=150&section=header&text=Micha%C3%ABl%20J.%20Pitz&fontSize=40&fontColor=f8fafc&fontAlignY=42&desc=D%C3%A9veloppeur%20Web%20%E2%80%A2%20PHP%20%7C%20Symfony%20%7C%20APIs%20%26%20Infrastructures&descAlignY=70&descSize=16](https://dev.michaeljpitz.com/images/mjp-logo-whitemode.png)" width="100%" alt="Bannière Michaël J. Pitz" />
 
 <br />
 
