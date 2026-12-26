@@ -1,7 +1,5 @@
 <div align="center">
 
-<!-- En-tête visuel épuré (modifiable avec vos codes couleurs hexadécimaux) -->
-<img src="(https://dev.michaeljpitz.com/images/mjp-logo-whitemode.png)" width="100%" alt="Bannière Michaël J. Pitz" />
 
 <br />
 
